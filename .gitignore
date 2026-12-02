@@ -1,0 +1,25 @@
+# Secrets - never commit these
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Generated at runtime / too large or private
+logs/
+*.log
+*.pkl
+data/*.csv
+!data/.gitkeep
+!models/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

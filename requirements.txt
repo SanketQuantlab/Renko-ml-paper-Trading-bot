@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+xgboost
+requests
+websocket-client
+mysql-connector-python
+python-dotenv

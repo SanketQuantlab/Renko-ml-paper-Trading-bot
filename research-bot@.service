@@ -1,0 +1,16 @@
+[Unit]
+Description=Research paper-trading bot (%i)
+After=network-online.target mysql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/research_bot/app
+EnvironmentFile=/home/ubuntu/research_bot/.env
+ExecStart=/home/ubuntu/research_bot/venv/bin/python bot.py --tf %i
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
